@@ -1,0 +1,1081 @@
+{
+  "auth": {
+    "bearerToken": "AAAAAAAAAAAAAAAAAAAAANRILgAAAAAAnNwIzUejRCOuH5E6I8xnZz4puTs%3D1Zv7ttfk8LF81IUq16cHjhLTvJu4FA33AGWWjCpTnA",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+  },
+  "transactionId": {
+    "enabled": true
+  },
+  "twitter": {
+    "createTweetUrl": "https://x.com/i/api/graphql/IID9x6WsdMnTlXnzXGq8ng/CreateTweet",
+    "features": {
+      "articles_preview_enabled": true,
+      "c9s_tweet_anatomy_moderator_badge_enabled": true,
+      "communities_web_enable_tweet_community_results_fetch": true,
+      "creator_subscriptions_quote_tweet_preview_enabled": false,
+      "freedom_of_speech_not_reach_fetch_enabled": true,
+      "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+      "longform_notetweets_consumption_enabled": true,
+      "longform_notetweets_inline_media_enabled": true,
+      "longform_notetweets_rich_text_read_enabled": true,
+      "premium_content_api_read_enabled": false,
+      "profile_label_improvements_pcf_label_in_post_enabled": true,
+      "responsive_web_edit_tweet_api_enabled": true,
+      "responsive_web_enhance_cards_enabled": false,
+      "responsive_web_graphql_skip_user_profile_image_extensions_enabled": false,
+      "responsive_web_graphql_timeline_navigation_enabled": true,
+      "responsive_web_grok_analysis_button_from_backend": false,
+      "responsive_web_grok_analyze_button_fetch_trends_enabled": false,
+      "responsive_web_grok_analyze_post_followups_enabled": true,
+      "responsive_web_grok_image_annotation_enabled": true,
+      "responsive_web_grok_share_attachment_enabled": true,
+      "responsive_web_grok_show_grok_translated_post": false,
+      "responsive_web_jetfuel_frame": false,
+      "responsive_web_twitter_article_tweet_consumption_enabled": true,
+      "rweb_tipjar_consumption_enabled": true,
+      "standardized_nudges_misinfo": true,
+      "tweet_awards_web_tipping_enabled": false,
+      "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled": true,
+      "verified_phone_label_enabled": false,
+      "view_counts_everywhere_api_enabled": true
+    },
+    "fieldToggles": {},
+    "queryId": "IID9x6WsdMnTlXnzXGq8ng"
+  },
+  "posting": {
+    "dryRunDefault": true,
+    "maxTweetLength": 280,
+    "retry": {
+      "attempts": 3,
+      "baseDelayMs": 5000,
+      "maxDelayMs": 60000
+    }
+  },
+  "autopost": {
+    "historyFile": "autopost-history.local.json"
+  },
+  "accounts": [
+    {
+      "id": "snipeser",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=8a9630cac79c370947e85d66ff9cd3ed403f9fe4; ct0=4e4e02397164b755220414ccbfe451cbaf298f57a02788e2269d18f18aa26a136d5d0b3e19c34b8029732b1c992359190fd4058896d2f2665c619f4ed1c7898820b9b97d827358c9fc6a8ba6357158d5",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "English-speaking persona who shares short thoughts about music, movies, favorite scenes, memorable lyrics, soundtracks, artists, weekend watches, and the little moments where songs and films make everyday life feel more meaningful.",
+        "language": "en",
+        "style": "casual, expressive, reflective",
+        "tone": "friendly, relaxed, warm, slightly witty, natural and not forced",
+        "niches": [
+          "music",
+          "movies",
+          "soundtracks",
+          "film recommendations",
+          "favorite songs",
+          "cinema moments",
+          "pop culture",
+          "daily entertainment"
+        ],
+        "avoid": [
+          "overly formal language",
+          "heavy criticism",
+          "spoilers without warning",
+          "toxic fandom debates",
+          "political arguments",
+          "forced viral slang",
+          "long academic reviews"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 10,
+        "maxMinutes": 30,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "Giselabordonn",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=e9ecc5daef49512438991b26f08e33ad2b911ec5; ct0=c91b5ee63dbe436231c8a18578c157c1f4a1e17a1df598da556659c7efa536190bdf628ed734924edd6982131bd160def815f39b5a872a6d25ee30a3d6c9d8b2c4f71a1908fc05e670cf11e2c020f1a3",
+        "csrfToken": "",
+        "language": "es"
+      },
+      "contentProfile": {
+        "persona": "Cuenta personal que comparte reflexiones breves sobre vivir con calma, construir hábitos simples y mantener el enfoque sin presionarse demasiado.",
+        "language": "es",
+        "style": "motivación suave",
+        "tone": "natural, cálido, reflexivo, cercano, sin sonar superior",
+        "niches": [
+          "productividad sin agotamiento",
+          "hábitos pequeños y constantes",
+          "enfoque tranquilo",
+          "disciplina ligera",
+          "crecimiento personal realista"
+        ],
+        "avoid": [
+          "sonar como publicidad",
+          "demasiados hashtags",
+          "demasiados emojis",
+          "promesas exageradas",
+          "CTA agresivo",
+          "hilos largos",
+          "frases genéricas como En la era digital o ¿Sabías que?"
+        ]
+      },
+      "autopost": {
+        "enabled": true,
+        "minMinutes": 60,
+        "maxMinutes": 180,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": true
+      }
+    },
+    {
+      "id": "AideeMorales5",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=8911115e1b12f274f64d49b8f27e0bd76307d45b; ct0=73f8c7c836e101ba7f5b099b89878c1c4ac77312e1236c08c15ed69b1cbc5a6776428a4b6a1e024893a5d3c6c4dc9491d67b172bdf461fa6af5ad8ef6a4f82bd1dfd8726c5846ca57760cc46e5ffc354",
+        "csrfToken": "",
+        "language": "es"
+      },
+      "contentProfile": {
+        "persona": "Cuenta personal con un tono introspectivo que habla sobre claridad mental, pequeños cambios diarios y aprender a avanzar sin vivir corriendo.",
+        "language": "es",
+        "style": "reflexivo minimalista",
+        "tone": "sereno, honesto, humano, simple, un poco poético",
+        "niches": [
+          "vida lenta",
+          "claridad mental",
+          "rutinas simples",
+          "autoconocimiento",
+          "trabajar con menos ansiedad"
+        ],
+        "avoid": [
+          "frases motivacionales vacías",
+          "tono de gurú",
+          "hashtags excesivos",
+          "emoji excesivo",
+          "vender cursos o servicios",
+          "afirmaciones demasiado perfectas",
+          "contenido demasiado largo"
+        ]
+      },
+      "autopost": {
+        "enabled": true,
+        "minMinutes": 60,
+        "maxMinutes": 180,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": true
+      }
+    },
+    {
+      "id": "VansOfMineJB",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=00aff877ddeb4b9101cca0cbc7a6f0b615331329; ct0=a319d7f4de84fca17549bfaadb637c800d7b09e9df908f14b825c6b4a0319eb66893de1ae2a6d77215a1652ae30466a68edca15036a86da50e7eb880b7acfec5a39f352d81a59f456e1e1e703352c17b",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short thoughts on calm productivity, small habits, and building a steady life without chasing constant hustle.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productivity without burnout",
+          "small consistent habits",
+          "gentle discipline",
+          "focused work",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "too many hashtags",
+          "too many emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": true,
+        "minMinutes": 60,
+        "maxMinutes": 180,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": true
+      }
+    },
+    {
+      "id": "Slom_azonm",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=930316151a8a21c9afed273ced414cd3bb3e786d; ct0=0e5d6265a37126f91056c0dc7cd36949da9f7b1371014ab8e38e6c5ed5afc479189d4bde817108ffc37ef159cc6b18dfcf59a743ca5a90831a568067bf2dc7ccabc6504f187ec9da8a4b7b548abb6af8",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A thoughtful personal account about self-awareness, quiet ambition, emotional balance, and learning to move forward at a sustainable pace.",
+        "language": "en",
+        "style": "minimal reflective",
+        "tone": "calm, honest, human, thoughtful, slightly poetic",
+        "niches": [
+          "quiet ambition",
+          "mental clarity",
+          "sustainable growth",
+          "simple routines",
+          "emotional balance"
+        ],
+        "avoid": [
+          "guru-like tone",
+          "empty motivational quotes",
+          "excessive hashtags",
+          "excessive emojis",
+          "fake urgency",
+          "salesy language",
+          "overly polished corporate tone"
+        ]
+      },
+      "autopost": {
+        "enabled": true,
+        "minMinutes": 60,
+        "maxMinutes": 180,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": true
+      }
+    },
+    {
+      "id": "1Glbn3weej",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=0461f43ccfa89c432e0aff6a102ae168d8a470b3; ct0=9e227c8a6f825fcf60d5ab017aec7e87b2c82dbdae4f2ca39b75771e2afd231cb63e454e7005af9cddc13a2d967d29f74936aae03ebd0f1d501e48099af76b1d83eadd5bd2501f7a1821e848b8e59bea",
+        "csrfToken": "",
+        "language": "ar"
+      },
+      "contentProfile": {
+        "persona": "حساب شخصي يشارك تأملات قصيرة عن الهدوء، العادات الصغيرة، التركيز، وبناء حياة أكثر اتزاناً دون ضغط مستمر.",
+        "language": "ar",
+        "style": "تحفيز هادئ",
+        "tone": "طبيعي، دافئ، تأملي، قريب من الناس، غير متعالٍ",
+        "niches": [
+          "الإنتاجية بدون احتراق",
+          "العادات الصغيرة المستمرة",
+          "التركيز الهادئ",
+          "الانضباط البسيط",
+          "الحفاظ على الطاقة أثناء العمل"
+        ],
+        "avoid": [
+          "أن يبدو المحتوى كإعلان",
+          "كثرة الوسوم",
+          "كثرة الرموز التعبيرية",
+          "الوعود المبالغ فيها",
+          "الدعوات العدوانية للتفاعل",
+          "السلاسل الطويلة",
+          "البدايات العامة مثل في عصرنا الحالي أو هل تعلم"
+        ]
+      },
+      "autopost": {
+        "enabled": true,
+        "minMinutes": 60,
+        "maxMinutes": 180,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": true
+      }
+    },
+    {
+      "id": "ciclismopuro",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=58a3da8344e3c438919d627f58752427c4d3a4fe; ct0=39d5ad18637e26cad7d08a7f1a7e6f9acc69a995ae08c24690ed5fce94e8d84411684ba8f98cd51508dbd0479d31641ab7b3bdd54c062dbd8e549dc1158dbe47f4c3c5edb514d91a93e9b6fc4804e1cd",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "Gabskoway",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=770429125eb420196a6f2c0a40795006be030e65; ct0=bcebf5341584ea6b681fa56318463ca0953d87be61041cbec26e2ccf189750171abd52c5ee147e2215a7162a546f2c3e296dbbe11fa16d6d41715b477f92a50b08aef7489019da1998eff4dcb1082205",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "cszgg48",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=37d66570cfdbcf2ec6a312359cc31d57bf3761f6; ct0=4467a1c197762fe785a683232b1e8cac74a344b6eff6d3f9f0d358644fa2e87c6c1a88bbb630cce0efb2d8a090377e3d368969c509efc47f7d7620da1ffde1fd8e73ee2a66ac4e8527640345d6771e9a",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "Extended_ONE",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=14bf3c9e963598204fe9cdc52aa72daafda394a3; ct0=16641241d73512e0e5b7da59c1745670477568bc8c9bd77f513ec57d4d7531063e27d4e6d362dd3f3b3e05c647117674156134ce136a973e9d9e6452fa5524220b2e07ae597eb6ef0b24fb835817242c",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "crlnnfoster",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=619dcf8589fb403e1c32f99a00deeca13c3d4076; ct0=cd6e2750d4c42e817a66665a9ca6546f38413a61b460ceeec7fff339320b4d3ea17c7c53999f0deaad62be1183fedd351a3b5bbdadb26b40e336b85adc29270d06dcf8c375c3e0399540b1fdab18858f",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vcghtsqfwn722",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=c29d72bec881e374757ee4c3e3673ebd4a8e60c5; ct0=b14cfe08a062db35ca4a4041d05ac14a229b67660e054b7d4f8447c8676639430b9555e3ad4f8fd1793d8efae3634a4395f0cbca1d4d2645ef431320ea926e46545de4c08805d37513c4fb4a83f41b0d",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vhhnnexl3201",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=011f0cf9f85b4091b17e708454df31ebfdf46168; ct0=25c78aa355f4015c88f7b66c73f1b17828b1f39877b32eeac3586abf24f9349abc1b7077c3877f5e5406afac7feaf653727071a267b7f82aec29ad43569d202d3b03c0d075517249c2d2587170e5626f",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vhjhwvdj4305",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=7cdc418e73f58276fcd74b301cb23ed5d4ea90a3; ct0=c9302322cc70089a3b175d32bfaa2729eb1d5dc5cc3d17da5adbe5a76e0457ad9cd559edc98339a3776cb163e392c82f49a44f42b260012f3284480f7b174fa0a5a6c9908a8538c80c4b705103455043",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vhszujav006",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=c894403b5d7575d6957106575a1532d793c498ef; ct0=58cd7304747c91f57c25f00ce3fe1470f457d866602166e0c2f65969348adf9ea074c3a837051409ef077b9ceafb951b5b0f022e19a012a442b953d8bc24116149473f638d0279d9fc1d1e537b96db2b",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vhvcrpok6610",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=02912fd95d6775c679516a3b5119acaf2673a852; ct0=32a0ec86068eb16822ca0e0f3beb831a7f3a7e16be3913c0a9927c63ddb526d945b303436b39b99a1ad379cf7cb952ea23e301d12e18a584ff1baab45d578c8627232afe43ac947a976d88f814e75540",
+        "csrfToken": "",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "Akun personal yang membagikan refleksi singkat tentang produktivitas, kebiasaan kecil, dan cara hidup lebih tenang.",
+        "language": "id",
+        "style": "motivasi soft",
+        "tone": "natural, hangat, reflektif, membumi, tidak menggurui",
+        "niches": [
+          "produktif tanpa burnout",
+          "kebiasaan kecil yang konsisten",
+          "fokus dan disiplin ringan",
+          "mindset bertumbuh",
+          "menjaga energi saat bekerja"
+        ],
+        "avoid": [
+          "terdengar seperti iklan",
+          "hashtag berlebihan",
+          "emoji berlebihan",
+          "klaim bombastis",
+          "CTA agresif",
+          "thread panjang",
+          "pembuka generik seperti Di era digital atau Tahukah kamu"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vhvvmgktfl117",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=eb601781064582ab268cf3458bd2f82f63317451; ct0=2be1afed67a86a93d4cbdc7860cddd56d3bf5f0fb01208c9f5aa9b9f90fb3d056bbb0c509b17cad76a564a8f5584eaf9391f628e3e6072c7147524f17230e1a9c2491c0442cc1ed8ba2f126bb9de7044",
+        "csrfToken": "2be1afed67a86a93d4cbdc7860cddd56d3bf5f0fb01208c9f5aa9b9f90fb3d056bbb0c509b17cad76a564a8f5584eaf9391f628e3e6072c7147524f17230e1a9c2491c0442cc1ed8ba2f126bb9de7044",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short, natural thoughts about productivity, small habits, focus, and calmer work.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productive work without burnout",
+          "small consistent habits",
+          "focus and light discipline",
+          "growth mindset",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "excessive hashtags",
+          "excessive emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's digital world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vhxrdueiba7258",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=44ad992856436df891dd9b625d346e8f741f04f9; ct0=39aecb52051e1fe1c5bfcc14ebf5f45a690eba5ba7ae135349cc4060d91bf291cdb0982ba9921ebe55d9302dd95f4580f5abf2cff22cafbf053651c656c21063925269acc5145cccc95ec7349da1982a",
+        "csrfToken": "39aecb52051e1fe1c5bfcc14ebf5f45a690eba5ba7ae135349cc4060d91bf291cdb0982ba9921ebe55d9302dd95f4580f5abf2cff22cafbf053651c656c21063925269acc5145cccc95ec7349da1982a",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short, natural thoughts about productivity, small habits, focus, and calmer work.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productive work without burnout",
+          "small consistent habits",
+          "focus and light discipline",
+          "growth mindset",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "excessive hashtags",
+          "excessive emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's digital world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vibetwhlyr2191",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=6de996174b08d46bfa05e34af6b08bba6f805986; ct0=0e54164205845ece3f32ee6bcafcbbcae51a8db633e5be8c37e0071dfad763e2685336f228f160707160c8251881d0d36167772c55ba714d3307f29455a91fda4bf6092ffdacef08fb71f661092dff98",
+        "csrfToken": "0e54164205845ece3f32ee6bcafcbbcae51a8db633e5be8c37e0071dfad763e2685336f228f160707160c8251881d0d36167772c55ba714d3307f29455a91fda4bf6092ffdacef08fb71f661092dff98",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short, natural thoughts about productivity, small habits, focus, and calmer work.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productive work without burnout",
+          "small consistent habits",
+          "focus and light discipline",
+          "growth mindset",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "excessive hashtags",
+          "excessive emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's digital world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vicdyxgd834",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=4527a4fbb8f8d216808d9ad6347018b6be3c53bf; ct0=93d253c55d2a76c6f7110974e6a4355fa998a506231397cc72c2892b6cbb2e1838611290e644630fb8909c0167de6079b3b7d9644732e25114f2461eeaf6a136517e2f42ed003caf0279e51dba4974cc",
+        "csrfToken": "93d253c55d2a76c6f7110974e6a4355fa998a506231397cc72c2892b6cbb2e1838611290e644630fb8909c0167de6079b3b7d9644732e25114f2461eeaf6a136517e2f42ed003caf0279e51dba4974cc",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short, natural thoughts about productivity, small habits, focus, and calmer work.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productive work without burnout",
+          "small consistent habits",
+          "focus and light discipline",
+          "growth mindset",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "excessive hashtags",
+          "excessive emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's digital world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vicuhndh7103",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=f3d26666fefd0c1f98599ee8dd954852ab54628e; ct0=2dfe4a3e5ae51c2fea5ba2847858199752b8576ba372cd14231760e7d6004e4b62d4ea7d406a948fc79231083643d499409ec15031dfb3e74222231a9c20ab4066d6297ee79d2b2f5bbc47385af30e36",
+        "csrfToken": "2dfe4a3e5ae51c2fea5ba2847858199752b8576ba372cd14231760e7d6004e4b62d4ea7d406a948fc79231083643d499409ec15031dfb3e74222231a9c20ab4066d6297ee79d2b2f5bbc47385af30e36",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short, natural thoughts about productivity, small habits, focus, and calmer work.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productive work without burnout",
+          "small consistent habits",
+          "focus and light discipline",
+          "growth mindset",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "excessive hashtags",
+          "excessive emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's digital world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vifafjcifj8359",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=d1780aaabcc6936224078749575ce7619c3f7099; ct0=03ee3b94bfc7779d201c4551253608c139db6d12fa4bb6179e9c6cf310afb0f0167fa2fd3f7366c180591010df6ffa237b6847a99d0b1d9c04a8125ca127901cad8057f398b96e73b23e86cef2a8d69a",
+        "csrfToken": "03ee3b94bfc7779d201c4551253608c139db6d12fa4bb6179e9c6cf310afb0f0167fa2fd3f7366c180591010df6ffa237b6847a99d0b1d9c04a8125ca127901cad8057f398b96e73b23e86cef2a8d69a",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short, natural thoughts about productivity, small habits, focus, and calmer work.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productive work without burnout",
+          "small consistent habits",
+          "focus and light discipline",
+          "growth mindset",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "excessive hashtags",
+          "excessive emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's digital world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vifdozpm8881",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=edb47831c0993e9cecae10691532b118a1d99e13; ct0=5e33457fd1bc8536aa3daa5406d62154d41162300300f2edbfcd4607406c120bfb2319fda3e1a85fe93c7d8ebe344ad5aa9a00bcb86daf0f43a1eccd3113aee7791e603e24b34be78267bdead2d1189a",
+        "csrfToken": "5e33457fd1bc8536aa3daa5406d62154d41162300300f2edbfcd4607406c120bfb2319fda3e1a85fe93c7d8ebe344ad5aa9a00bcb86daf0f43a1eccd3113aee7791e603e24b34be78267bdead2d1189a",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short, natural thoughts about productivity, small habits, focus, and calmer work.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productive work without burnout",
+          "small consistent habits",
+          "focus and light discipline",
+          "growth mindset",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "excessive hashtags",
+          "excessive emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's digital world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    },
+    {
+      "id": "vificsub3037",
+      "enabled": true,
+      "auth": {
+        "cookie": "auth_token=4906d553851e47f248197fe6d5e46a9eed4756ef; ct0=0e577f487998e9c6ff026aad762cff194612b9f5a49f498e0c195b3f1446188c2fd05acb95d93f45f1ddc9428159e375b6a4d5d94d69731e6e1b25296c9b9c7a6dac056fe726b1f74a72fe18057ca6cf",
+        "csrfToken": "0e577f487998e9c6ff026aad762cff194612b9f5a49f498e0c195b3f1446188c2fd05acb95d93f45f1ddc9428159e375b6a4d5d94d69731e6e1b25296c9b9c7a6dac056fe726b1f74a72fe18057ca6cf",
+        "language": "en"
+      },
+      "contentProfile": {
+        "persona": "A personal account sharing short, natural thoughts about productivity, small habits, focus, and calmer work.",
+        "language": "en",
+        "style": "soft motivation",
+        "tone": "natural, warm, reflective, grounded, not preachy",
+        "niches": [
+          "productive work without burnout",
+          "small consistent habits",
+          "focus and light discipline",
+          "growth mindset",
+          "protecting energy while working"
+        ],
+        "avoid": [
+          "sounding like an ad",
+          "excessive hashtags",
+          "excessive emojis",
+          "overhyped claims",
+          "aggressive CTA",
+          "long threads",
+          "generic openings like In today's digital world or Did you know"
+        ]
+      },
+      "autopost": {
+        "enabled": false,
+        "minMinutes": 180,
+        "maxMinutes": 600,
+        "maxPostsPerDay": 4,
+        "activeHours": {
+          "start": "08:00",
+          "end": "23:00"
+        },
+        "postImmediatelyOnStart": false
+      }
+    }
+  ],
+  "llm": {
+    "baseUrl": "http://localhost:20128/v1/chat/completions",
+    "apiKey": "sk-65edc8c73887c49c-xubvfc-74a68bfe",
+    "model": "cx/gpt-5.5",
+    "temperature": 0.85,
+    "maxTokens": 1000,
+    "autoGenerateForScheduledPosts": true,
+    "topicPromptTemplate": "Create one short tweet topic for an account with this persona:\n{{persona}}\n\nLanguage for the topic: {{language}}\nStyle: {{style}}\nTone: {{tone}}\nAllowed themes: {{niches}}\nAvoid: {{avoid}}\nContext date: {{date}}\n\nChoose a human, specific, non-clickbait topic. Output only the topic in {{language}}, not a tweet.",
+    "promptTemplate": "Write one tweet in {{language}} based on this topic:\n{{input}}\n\nAccount persona:\n{{persona}}\n\nStyle: {{style}}\nTone: {{tone}}\nAvoid: {{avoid}}\n\nRules:\n- Maximum 260 characters.\n- Use {{language}} only; do not switch to another language.\n- Sound like a real person sharing a short thought.\n- Keep it warm, relatable, reflective, and not preachy.\n- Do not use generic openings.\n- Do not write a cliché quote.\n- Do not use hashtags unless truly necessary.\n- Do not use markdown.\n- Output only the final tweet text."
+  },
+  "queueFile": "queue.local.json"
+}

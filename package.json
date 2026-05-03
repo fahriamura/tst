@@ -1,0 +1,37 @@
+{
+  "name": "automation-tweet",
+  "version": "0.1.0",
+  "description": "Local scheduled tweet automation using X/Twitter internal API and configurable LLM generation.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./src/lib.js",
+    "./lib": "./src/lib.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "post": "node src/index.js post",
+    "follow": "node src/index.js follow",
+    "unfollow": "node src/index.js unfollow",
+    "generate": "node src/index.js generate",
+    "config:update": "node src/index.js config:update",
+    "config:add-account": "node src/index.js config:add-account",
+    "db:init": "node src/index.js db:init",
+    "db:import-config": "node src/index.js db:import-config",
+    "accounts:list": "node src/index.js accounts:list",
+    "accounts:enable": "node src/index.js accounts:enable",
+    "accounts:disable": "node src/index.js accounts:disable",
+    "autopost": "node src/index.js autopost",
+    "schedule:run": "node src/index.js schedule:run",
+    "schedule:watch": "node src/index.js schedule:watch",
+    "dry-run": "node src/index.js post --dry-run",
+    "mutual-follow": "node src/index.js mutual-follow"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.9.0",
+    "x-client-transaction-id": "^0.2.3"
+  }
+}

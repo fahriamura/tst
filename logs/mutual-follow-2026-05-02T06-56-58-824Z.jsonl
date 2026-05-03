@@ -1,0 +1,4 @@
+{"ts":"2026-05-02T06:56:58.827Z","index":1,"total":4,"from":"vhszujav006","to":"ciclismopuro","dryRun":true,"status":"dry-run","target":{"type":"screen_name","value":"ciclismopuro"}}
+{"ts":"2026-05-02T06:57:01.374Z","index":2,"total":4,"from":"ciclismopuro","to":"vhszujav006","dryRun":true,"status":"dry-run","target":{"type":"screen_name","value":"vhszujav006"}}
+{"ts":"2026-05-02T06:57:01.375Z","index":3,"total":4,"from":"vhszujav006","to":"snipeser","dryRun":true,"status":"dry-run","target":{"type":"screen_name","value":"snipeser"}}
+{"ts":"2026-05-02T06:57:01.375Z","index":4,"total":4,"from":"snipeser","to":"vhszujav006","dryRun":true,"status":"dry-run","target":{"type":"screen_name","value":"vhszujav006"}}
